@@ -1,21 +1,66 @@
-# Hi there, I'm Ismail 👋
+<img src="assets/banner.svg" alt="Ismail Dogan, Software Engineer. Payments, distributed systems and AI." width="100%">
 
-## About Me
-- 🏢 I'm currently working at @Checkout.com as a Software Engineer. 
-- 📚 I am also studying Artificial Intelligence at the University of Liverpool.
-- 💻 I love writing code and learning about new technologies.
-- 🌱 I’m always open to collaborating on projects and innovative/disruptive ideas.
+## Hi there, I'm Ismail 👋
 
-## My GitHub Stats
-![Ismail's GitHub Stats](https://github-readme-stats-rickstaa.vercel.app/api?username=dogaanismail&show_icons=true&theme=default)
+- 🏢 I am a Software Engineer at [Checkout.com](https://www.checkout.com).
+- 🎓 I graduated from the University of Liverpool with an **MSc in Artificial Intelligence**.
+- 💻 I love to write code and learn about new technologies.
+- 🌱 I am always open to new ideas and to work together on projects.
 
-## Language Usage
-![Top Langs](https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=dogaanismail&layout=compact&theme=default)
+## 🚀 Featured project
 
-## My Coding Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=dogaanismail&theme=dark&background=000000)
+### [AI-native digital banking platform](https://github.com/dogaanismail/multi-agents-in-fintech-regulatory-compliance)
 
-## Connect with Me
-[![Linkedin Badge](https://img.shields.io/badge/-Ismail%20Dogan-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ismail-dogan/)](https://www.linkedin.com/in/ismail-dogan/)
-[![Stack Overflow Badge](https://img.shields.io/badge/-Ismail%20Dogan-orange?style=flat&logo=Stack%20Overflow&logoColor=white&link=https://stackoverflow.com/users/10284940/ismail-dogan)](https://stackoverflow.com/users/10284940/ismail-dogan)
-[![GitHub Badge](https://img.shields.io/badge/-dogaanismail-181717?style=flat&logo=github&logoColor=white&link=https://github.com/dogaanismail)](https://github.com/dogaanismail)
+This is my MSc project. It is an event-driven bank that examines each payment for money laundering.
+Three machine learning agents give their opinions, and a reinforcement learning orchestrator makes one decision that people can audit.
+
+```mermaid
+flowchart LR
+    payment([Payment]) --> engine[Payment engine<br/>event sourcing + sagas]
+    engine -- Kafka --> risk[Risk engine]
+    risk -- Kafka --> orchestrator{{MADDPG orchestrator}}
+    orchestrator <--> pattern[Transaction pattern agent]
+    orchestrator <--> customer[Customer risk agent]
+    orchestrator <--> network[Network analysis agent]
+    orchestrator --> decision([Proceed, escalate or block])
+    officer[Compliance officer] -. feedback .-> orchestrator
+```
+
+**Built with** Java, Spring Boot, Axon, Kafka, TigerBeetle, Neo4j, Python, PyTorch, XGBoost and React.
+
+### More projects
+
+| Project | What it is |
+|---|---|
+| [bank-solution](https://github.com/dogaanismail/bank-solution) | A core banking solution with microservices, domain-driven design and event sourcing |
+| [read-together](https://github.com/dogaanismail/read-together) | A platform where people who stutter record and share their reading practice |
+| [energy-company](https://github.com/dogaanismail/energy-company) | Microservices that let customers monitor energy use, metering points and prices |
+| [mcp-nium-server-sandbox](https://github.com/dogaanismail/mcp-nium-server-sandbox) | A sample MCP server for the Nium sandbox APIs |
+
+## 🛠️ Tech stack
+
+| Area | Tools |
+|---|---|
+| **Backend** | Java, Spring Boot, Axon, C#, .NET |
+| **Data and events** | Kafka, Avro, PostgreSQL, Neo4j, TigerBeetle |
+| **AI** | Python, PyTorch, XGBoost, CatBoost, FastAPI |
+| **Frontend** | TypeScript, React |
+| **Platform** | Docker, Kubernetes, Terraform, GitHub Actions, OpenTelemetry, Grafana |
+
+## 📊 GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" alt="My GitHub contributions, longest streak and stars" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" alt="The languages in my active public repositories" width="100%">
+</picture>
+
+<sub>A [GitHub Action](.github/workflows/update-cards.yml) in this repository makes these cards each week. The language card does not include notebooks, HTML or CSS.</sub>
+
+## 🤝 Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/ismail-dogan/) · [Stack Overflow](https://stackoverflow.com/users/10284940/ismail-dogan) · [ismaildogaan.com](https://ismaildogaan.com)
