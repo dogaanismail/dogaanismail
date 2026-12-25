@@ -7,12 +7,16 @@
 - 💻 I love to write code and learn about new technologies.
 - 🌱 I am always open to new ideas and to work together on projects.
 
-## 🚀 Featured project
+## 🎓 My master's thesis: three AI agents walk into a bank 🏦
 
-### [AI-native digital banking platform](https://github.com/dogaanismail/multi-agents-in-fintech-regulatory-compliance)
+One looks at the **payment**. One looks at the **customer**. One looks at the **network** around them.
+They do not always agree, so I taught them to catch money laundering as a team.
 
-This is my MSc project. It is an event-driven bank that examines each payment for money laundering.
-Three machine learning agents give their opinions, and a reinforcement learning orchestrator makes one decision that people can audit.
+> 🧠 The trick is **MADDPG** (Multi-Agent Deep Deterministic Policy Gradient).
+> Each agent has its own **actor** that votes: block or allow. One shared **critic** scores the whole team.
+> When a compliance officer corrects a decision, the agents learn from it.
+
+And because agents need a bank to protect, [I built that too](https://github.com/dogaanismail/multi-agents-in-fintech-regulatory-compliance):
 
 ```mermaid
 flowchart LR
