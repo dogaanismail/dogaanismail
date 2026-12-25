@@ -35,7 +35,7 @@ flowchart LR
 | [bank-solution](https://github.com/dogaanismail/bank-solution) | A core banking solution with microservices, domain-driven design and event sourcing |
 | [read-together](https://github.com/dogaanismail/read-together) | A platform where people who stutter record and share their reading practice |
 | [energy-company](https://github.com/dogaanismail/energy-company) | Microservices that let customers monitor energy use, metering points and prices |
-| [mcp-nium-server-sandbox](https://github.com/dogaanismail/mcp-nium-server-sandbox) | A sample MCP server for the Nium sandbox APIs |
+| [DevPlatform](https://github.com/dogaanismail/DevPlatform) | A social platform where software developers meet, made with .NET and Angular |
 
 ## 🛠️ Tech stack
 
@@ -63,4 +63,6 @@ flowchart LR
 
 ## 🤝 Connect with me
 
-[LinkedIn](https://www.linkedin.com/in/ismail-dogan/) · [Stack Overflow](https://stackoverflow.com/users/10284940/ismail-dogan) · [ismaildogaan.com](https://ismaildogaan.com)
+<a href="https://www.linkedin.com/in/ismail-dogan/"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="40"></a>
+<a href="https://stackoverflow.com/users/10284940/ismail-dogan"><img src="assets/link-stackoverflow.svg" alt="Stack Overflow" height="40"></a>
+<a href="https://ismaildogaan.com"><img src="assets/link-website.svg" alt="ismaildogaan.com" height="40"></a>
